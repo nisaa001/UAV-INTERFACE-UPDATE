@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+config.json
+kayitlar/
+build/
+dist/
+*.spec
+kayit_*.mp4
